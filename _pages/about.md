@@ -37,12 +37,18 @@ These efforts are closely tied to simulation-based inference and cosmological mo
 * [**Galaxy Clustering**](https://github.com/maho3/ltu-cmass) :  As part of the [learing the Universe Collaboration](https://learning-the-universe.org/), I work on forward modeling galaxy clustering from the BOSS survey and performing inference across multiple simulations.
 * [**21cm Signal**](https://github.com/suicee/21cmPipeline) : During the early years of my PhD, I focused on inference from 21cm cosmology. I recently led a team in the [SKA-Data-Chanllenge](https://sdc3.skao.int/challenges/inference), developing a full forward and inference pipeline that performed well in the competition
 
-In addition to research, I organized the Data Science Group at THU-DOA from 2021 to 2023, where we explored a range of topics related to machine learning and astrophysics. Some of this work is available in our [repo](https://github.com/ZechangSun/THU-DoA-DATA-SCIENCE).
+
 
 My future research will focus primarily on two directions:
 
 * **Exploring information theory and metrics** : I remain deeply interested in the concept of information—it provides a powerful, quantitative way to formalize our intuitions and understanding of data. I believe information-theoretic tools can offer valuable insights across many aspects of cosmology. Additionally, their close connection to generative models opens up exciting possibilities that I plan to explore further.
 * **Advancing forward modeling and addressing model misspecification** : As inference methods continue to improve, one of the key bottlenecks lies in the accuracy of the forward models. Inadequate or incorrect forward modeling can lead to significant biases in the results. I aim to work on improving these forward processes and developing methods that are robust to potential model misspecifications.
+
+### Community & Service
+
+From 2021 to 2023, I organized the Data Science Group at THU-DOA, where we explored topics at the intersection of machine learning and astrophysics. Some of this work is available in our [repository](https://github.com/ZechangSun/THU-DoA-DATA-SCIENCE).  
+
+This fall, I am also organizing the ML × Astro/Cosmo Group Meeting at Johns Hopkins University.  
 
 ### Hobbies
 
