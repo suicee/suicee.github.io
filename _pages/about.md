@@ -2,53 +2,29 @@
 layout: about
 title: about
 permalink: /
-subtitle: suic20@mails.tsinghua.edu.cn.
+subtitle: whusuice@gmail.com.
 
 profile:
   align: right
   image: my_pic.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p>Tsinghua University, Beijing, China</p>
+    <p>Johns Hopkins University, MD, USA</p>
 
 news: false  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
-I am a graduate student in the Department of Astronomy at Tsinghua University, China, since 2020, working under the supervision of [Prof. Yi Mao](http://i.astro.tsinghua.edu.cn/~ymao/members/). I am currently visiting Johns Hopkins University, where I am co-supervised by [Prof. Ben Wandelt](https://benwandelt.org/).
+I am a researcher working on cosmology, statistical inference, and machine learning. I obtained my PhD from the Department of Astronomy at Tsinghua University, China, under the advice of [Prof. Yi Mao](http://i.astro.tsinghua.edu.cn/~ymao/members/). During my PhD, I spent two years at IAP Paris and JHU in the USA, working with [Prof. Ben Wandelt](https://benwandelt.org/). I am currently a short-term research scientist at Johns Hopkins University, and will be joining Ohio State University later this year as a CASPER Fellow and CCAPP affiliated fellow.
 
 ### Research
 
-My primary research interests lie at the intersection of machine learning, statistical methods, and astronomy. I focus on leveraging techniques such as simulation-based inference, information theory, and generative models to tackle key data challenges in cosmology.
-
-A major theme of my work is the application of information-theoretic approaches to cosmological inference. I have explored how mutual information and related metrics can guide the design of summary statistics and improve the interpretability and efficiency of inference pipelines:
-
-* [**Quantifying Information Content**](https://arxiv.org/abs/2307.04994): Demonstrates how mutual information can be used to select optimal summary statistics for cosmological inference.
-* [**Extracting Complementary Information**](https://arxiv.org/abs/2410.07548): Extends the previous work by showing how to learn new summaries that are complementary to existing ones—enhancing both informativeness and interpretability.
-* [**Learning Local information**](https://arxiv.org/abs/2507.07833): Introduces a novel approach that uses score matching to learn the Fisher score of arbitrary models, enabling accurate Fisher forecasts without relying on explicit likelihoods.
-
-More recently, I’ve been exploring forward modeling techniques for cosmological analysis. One example is:
-
-* [**Symbolic Emulator for Matter Spectrum**](https://arxiv.org/abs/2410.14623): Uses symbolic regression to construct accurate, interpretable, and efficient emulators for the linear and nonlinear matter power spectra.
-
-These efforts are closely tied to simulation-based inference and cosmological modeling. I'm also involved in several collaborative projects where we apply these methods to real or realistic data:
-
-* [**Galaxy Clustering**](https://github.com/maho3/ltu-cmass) :  As part of the [learing the Universe Collaboration](https://learning-the-universe.org/), I work on forward modeling galaxy clustering from the BOSS survey and performing inference across multiple simulations.
-* [**21cm Signal**](https://github.com/suicee/21cmPipeline) : During the early years of my PhD, I focused on inference from 21cm cosmology. I recently led a team in the [SKA-Data-Chanllenge](https://sdc3.skao.int/challenges/inference), developing a full forward and inference pipeline that performed well in the competition
-
-
-
-My future research will focus primarily on two directions:
-
-* **Exploring information theory and metrics** : I remain deeply interested in the concept of information—it provides a powerful, quantitative way to formalize our intuitions and understanding of data. I believe information-theoretic tools can offer valuable insights across many aspects of cosmology. Additionally, their close connection to generative models opens up exciting possibilities that I plan to explore further.
-* **Advancing forward modeling and addressing model misspecification** : As inference methods continue to improve, one of the key bottlenecks lies in the accuracy of the forward models. Inadequate or incorrect forward modeling can lead to significant biases in the results. I aim to work on improving these forward processes and developing methods that are robust to potential model misspecifications.
+My research sits at the intersection of machine learning, statistical methods, and astronomy, using simulation-based inference, information theory, and generative models to tackle key data challenges in cosmology. A major theme is applying information theory to cosmological inference, using mutual information and related metrics to design better summary statistics and more interpretable, efficient inference pipelines — from [**quantifying the information content**](https://arxiv.org/abs/2307.04994) of summary statistics, to [**extracting complementary information**](https://arxiv.org/abs/2410.07548) beyond existing summaries, to [**learning local information**](https://arxiv.org/abs/2507.07833) via score matching to enable Fisher forecasts without explicit likelihoods. I've also been exploring forward modeling for cosmological analysis, including a [**symbolic emulator**](https://arxiv.org/abs/2410.14623) for the matter power spectrum, and applying these methods in collaborative projects on [**galaxy clustering**](https://github.com/maho3/ltu-cmass) from the BOSS survey with the [Learning the Universe Collaboration](https://learning-the-universe.org/), and on [**21cm signal**](https://github.com/suicee/21cmPipeline) inference, where I recently led a team in the [SKA Data Challenge](https://sdc3.skao.int/challenges/inference). Going forward, I plan to push further on information-theoretic tools and their ties to generative models, and on improving forward models to address model misspecification, a key bottleneck in simulation-based inference.
 
 ### Community & Service
 
-From 2021 to 2023, I organized the Data Science Group at THU-DOA, where we explored topics at the intersection of machine learning and astrophysics. Some of this work is available in our [repository](https://github.com/ZechangSun/THU-DoA-DATA-SCIENCE).  
-
-This fall, I am also organizing the ML × Astro/Cosmo Group Meeting at Johns Hopkins University.  
+I organized the Data Science Group at THU-DOA (2021–2023), exploring topics at the intersection of machine learning and astrophysics — see our [repository](https://github.com/ZechangSun/THU-DoA-DATA-SCIENCE). Since 2025, I've also been organizing the ML × Astro/Cosmo Group Meeting at Johns Hopkins University.  
 
 ### Hobbies
 
